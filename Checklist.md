@@ -1,2 +1,3 @@
-* A database-adding script
-******* routing mapping 
+? A database-adding script
+------ x routing mapping 
+------ x mapping tags filters 
